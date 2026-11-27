@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"> 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Konstantinos Nasioudis | Software Developer</title>
@@ -106,16 +106,16 @@
 
         .projects {
             display: flex;
+            flex-wrap: wrap;
             justify-content: center;
             gap: 25px;
         }
-        
-        .project {
-            width: 100%;
-            max-width: 750px;
-        }
 
         .project {
+            flex: 1 1 340px;
+            max-width: 520px;
+            display: flex;
+            flex-direction: column;
             background: white;
             padding: 30px;
             border-radius: 14px;
@@ -160,6 +160,8 @@
 
         .button {
             display: inline-block;
+            align-self: flex-start;
+            margin-top: auto;
             padding: 10px 18px;
             background: #2563eb;
             color: white;
@@ -348,6 +350,47 @@
             </div>
 
 
+            <!-- INSURANCE DESKTOP APP -->
+
+            <div class="project">
+
+                <h3>Insurance Desktop App</h3>
+
+                <div class="project-images">
+                    
+                    <img src="images/insurance-entry.png" alt="Insurance Desktop App policy entry screen">
+                    
+                    <img src="images/insurance-management.png" alt="Insurance Desktop App policy management and search screen">
+                
+                </div>
+
+                <p>
+                    A Python desktop application for managing
+                    insurance policies, with policy entry,
+                    search by customer name (including
+                    Greeklish-to-Greek conversion), license plate
+                    or expiration date, CSV/TXT imports from
+                    provider files, automatic MySQL backups
+                    with restore, and a light/dark theme.
+                </p>
+
+                <div class="technologies">
+
+                    Python · ttkbootstrap · MySQL · pandas
+
+                </div>
+
+                <a
+                    class="button"
+                    href="https://github.com/KonstantinosNasioudis/InsuranceDesktopApp"
+                    target="_blank"
+                >
+                    View on GitHub
+                </a>
+
+            </div>
+
+
         </div>
 
     </section>
@@ -370,6 +413,8 @@
             <span class="tech">Machine Learning</span>
             <span class="tech">MySQL</span>
             <span class="tech">Redis</span>
+            <span class="tech">ttkbootstrap</span>
+            <span class="tech">pandas</span>
             <span class="tech">Git</span>
             <span class="tech">GitHub</span>
 
